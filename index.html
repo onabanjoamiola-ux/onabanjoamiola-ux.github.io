@@ -202,9 +202,9 @@
           <p class="project-index"><span class="num">01</span> / MSc Dissertation</p>
           <h3 id="p1-title">Event-Driven Simulation of Capacity Management and Care Pathways for Dog Rehoming</h3>
           <p class="project-summary">
-            A discrete-event simulation of Dogs Trust's rehoming operations, built on operational data
-            extracted from their Salesforce CRM under a formal data sharing agreement. Five operational
-            scenarios were modelled to find which combinations of changes produce the greatest
+            I built a discrete-event simulation of Dogs Trust's rehoming operations, using operational data
+            extracted from their Salesforce CRM under a formal data sharing agreement. I modelled five
+            operational scenarios to find which combinations of changes produce the greatest
             improvement in throughput and welfare outcomes.
           </p>
           <ul class="tag-row" aria-label="Technologies">
@@ -309,7 +309,7 @@
           <p class="project-index"><span class="num">02</span> / Machine Learning</p>
           <h3 id="p2-title">Human Activity Recognition</h3>
           <p class="project-summary">
-            Can a phone tell what you are doing just from how it moves? This project trained a model
+            Can a phone tell what you are doing just from how it moves? I trained a model
             to recognise six everyday activities (walking, jogging, sitting, standing, and going up or
             down stairs) using only the motion sensor inside a smartphone, with recordings from 36 people.
             It finished 3rd in a Kaggle competition run within the LJMU MSc programme.
@@ -340,18 +340,18 @@
               <h4>The problem</h4>
               <p>Each recording is 10 seconds of phone movement, measured 20 times a second in three directions. The model sees only those numbers and has to name the activity. Walking and jogging are easy to tell apart. Going upstairs and going downstairs look almost identical, and sitting and standing had very few examples to learn from.</p>
               <h4>Approach: better information, not a bigger model</h4>
-              <p>Instead of reaching for a more complex model, I gave a simpler one better information. Each raw recording was turned into <strong>279 features</strong>, measurements that describe the movement, in four groups:</p>
+              <p>Instead of reaching for a more complex model, I gave a simpler one better information. I turned each raw recording into <strong>279 features</strong>, measurements that describe the movement, in four groups:</p>
               <ul>
                 <li><strong>Time-domain statistics:</strong> basic summaries of the signal, such as how strong the movement is, how much it varies and how often it changes direction.</li>
                 <li><strong>Jerk:</strong> how quickly the acceleration itself changes. Every stair step produces a sharp jolt, while walking on level ground is smoother.</li>
                 <li><strong>Frequency (FFT):</strong> a Fast Fourier Transform breaks the movement down into its rhythms. Walking repeats about 1–2 times a second and jogging about 2–3 times, so rhythm separates them clearly.</li>
                 <li><strong>Cross-axis correlations:</strong> how movement in the three directions rises and falls together. This reflects body posture, because people lean differently going up stairs than coming down.</li>
               </ul>
-              <p style="margin-top:0.9rem;">Each 10-second recording was also split into three shorter windows of about 1.65 seconds. The features were measured in each window, so the model could see how the movement changed during the recording, not just its overall average.</p>
+              <p style="margin-top:0.9rem;">I also split each 10-second recording into three shorter windows of about 1.65 seconds and measured the features in each one, so the model could see how the movement changed during the recording, not just its overall average.</p>
               <h4>Testing it fairly</h4>
               <ul>
-                <li><strong>GroupKFold cross-validation</strong> kept all of one person's recordings together, so the model was always tested on people it had never seen. A random split would let it recognise a person's individual walking style instead of the activity, which makes the score look better than it really is.</li>
-                <li>The final model, <strong>LightGBM</strong> (a fast decision-tree method), was deliberately kept simple so that it learned general patterns rather than memorising the training data.</li>
+                <li>I used <strong>GroupKFold cross-validation</strong>, which keeps all of one person's recordings together, so the model was always tested on people it had never seen. A random split would let it recognise a person's individual walking style instead of the activity, which makes the score look better than it really is.</li>
+                <li>I deliberately kept the final model, <strong>LightGBM</strong> (a fast decision-tree method), simple so that it learned general patterns rather than memorising the training data.</li>
               </ul>
               <h4>Reported results</h4>
               <ul>
@@ -413,9 +413,9 @@
           <p class="project-index"><span class="num">03</span> / NLP &amp; Data Engineering</p>
           <h3 id="p3-title">Geopolitical Reddit Sentiment Analysis</h3>
           <p class="project-summary">
-            What is the mood of online conversations about world affairs? This project collected over
+            What is the mood of online conversations about world affairs? I collected over
             5,000 Reddit comments from communities that discuss geopolitics and international affairs,
-            and measured whether each comment was positive, negative or neutral. It analysed past comments
+            and measured whether each comment was positive, negative or neutral. I analysed past comments
             in bulk and new comments live as they were posted, on a dashboard that refreshed every 100 seconds.
           </p>
           <ul class="tag-row" aria-label="Technologies">
@@ -445,11 +445,11 @@
             <div class="details-panel">
               <h4>How it worked</h4>
               <ul>
-                <li><strong>Past comments:</strong> over 5,000 comments from six communities were collected, cleaned, scored and stored in a MongoDB database.</li>
-                <li><strong>Live comments:</strong> new comments from four communities were scored the moment they were posted and shown on an interactive dashboard with running averages.</li>
+                <li><strong>Past comments:</strong> I collected, cleaned and scored over 5,000 comments from six communities and stored them in a MongoDB database.</li>
+                <li><strong>Live comments:</strong> I scored new comments from four communities the moment they were posted and showed them on an interactive dashboard with running averages.</li>
               </ul>
               <h4>Two ways of measuring mood</h4>
-              <p>Every comment was scored by two widely used tools, so that each could be checked against the other.</p>
+              <p>I scored every comment with two widely used tools, so that each could be checked against the other.</p>
               <ul>
                 <li><strong>VADER</strong> (Valence Aware Dictionary and sEntiment Reasoner) is built for social media. It uses a dictionary of words rated as positive or negative and adjusts for things like capital letters, exclamation marks and words such as "not". Each comment gets a score from −1 (very negative) to +1 (very positive).</li>
                 <li><strong>TextBlob</strong> is a general-purpose Python library for working with text. It gives a similar score from −1 to +1, plus a second score from 0 (factual) to 1 (opinion) for how subjective the comment is.</li>
@@ -525,7 +525,7 @@
           <p class="project-summary">
             Exploratory data analysis (EDA) is the first, careful look at a dataset: what is in it,
             what patterns stand out, and what problems need fixing before anyone builds a model on it.
-            This project applied it to four public datasets from very different fields (ocean climate,
+            I applied it to four public datasets from very different fields (ocean climate,
             heart health, glass chemistry and wine quality), producing 20 charts written up for both
             technical and general readers.
           </p>
@@ -641,9 +641,9 @@
           <h3 id="p5-title">Rise of the Superbugs</h3>
           <p class="project-summary">
             When an antibiotic kills most of an infection, do the few resistant bacteria that survive
-            die out or take over? This project used computer simulation to answer that, tracking
+            die out or take over? My co-author Imariabe Enobakhare and I used computer simulation to answer that, tracking
             thousands of simulated bacterial populations generation by generation to see how often
-            resistance survives and what decides it. Co-authored with Imariabe Enobakhare as a fully
+            resistance survives and what decides it. We wrote it up as a fully
             reproducible R Markdown report.
           </p>
           <ul class="tag-row" aria-label="Technologies">
@@ -773,7 +773,7 @@
           <p class="project-summary">
             Fake, substandard and contaminated medicines, food and cosmetics are killing people in Nigeria,
             and NAFDAC is the agency meant to stop them. It reports a great deal of activity every year:
-            raids, recalls, inspections and prosecutions. This self-initiated review asked a simple question:
+            raids, recalls, inspections and prosecutions. I started this review on my own to ask a simple question:
             when NAFDAC says it acted, can the public find out whether anything got safer? Drawing on 96
             sources, 60 of them independent of NAFDAC, it covers January 2020 to September 2026.
           </p>
@@ -807,7 +807,7 @@
                 <li>Poisoned products kill. In 2008–09, before the review period, a teething syrup for babies contaminated with an industrial solvent killed <strong>54 of 57</strong> children affected. In September 2026 a methanol-laced local drink in Ondo State was linked to <strong>48 or 49 deaths</strong> (press reports, preliminary figures).</li>
               </ul>
               <h4>What NAFDAC reports and what anyone can check</h4>
-              <p>Twenty-three NAFDAC interventions were followed step by step, from the problem to the action, the result, any follow-up and any measured change:</p>
+              <p>I followed 23 NAFDAC interventions step by step, from the problem to the action, the result, any follow-up and any measured change:</p>
               <ul>
                 <li><strong>22</strong> had documented activity and <strong>17</strong> a documented immediate result.</li>
                 <li>Only <strong>3</strong> had any documented follow-up, <strong>2</strong> a measured outcome, and <strong>1</strong> an outcome the public can verify independently. That one is a WHO rating of the agency's capacity, not evidence of safer products.</li>
@@ -823,7 +823,7 @@
               <h4>What it means</h4>
               <p>For most of what NAFDAC reports, the public record stops at the action. A recall announced is not a recall completed, and a raid on a market does not show fewer fake medicines are sold there afterwards. When a public regulator cannot show the results of its work, that is itself a problem. It is <strong>an accountability gap, not proof of failure</strong>.</p>
               <h4>Scope note</h4>
-              <p>The review uses only publicly available sources, and every figure is traced to a listed reference. It does not conclude that NAFDAC is ineffective. No independent study is nationally representative, so no national rate of unsafe products, and no share of illness caused by them, can yet be calculated.</p>
+              <p>I used only publicly available sources, and every figure is traced to a listed reference. It does not conclude that NAFDAC is ineffective. No independent study is nationally representative, so no national rate of unsafe products, and no share of illness caused by them, can yet be calculated.</p>
             </div>
           </details>
         </div>
@@ -838,22 +838,22 @@
         <p class="eyebrow">Research focus</p>
         <h2 id="research-heading">Data that answers real-world questions.</h2>
         <p>
-          Amiola is drawn to work where data has to answer a practical question for an organisation
+          I am drawn to work where data has to answer a practical question for an organisation
           or the public: <strong>where is capacity running short, what is actually driving an outcome,
           and which change would make the biggest difference?</strong>
         </p>
         <p>
-          That thread runs through his work so far, from modelling how a charity's rehoming operations
+          That thread runs through my work so far, from modelling how a charity's rehoming operations
           cope under pressure, to simulating how antibiotic resistance spreads, to examining what the
           public record can and cannot show about how well a regulator protects people.
         </p>
         <p>
-          The approach stays the same each time: start from the question the people affected are asking,
+          My approach stays the same each time: start from the question the people affected are asking,
           be honest about what the data can and cannot support, and present findings so that a
           non-technical reader can act on them.
         </p>
         <p>
-          Fuller write-ups of current research will be shared here once they are cleared for publication.
+          I will share fuller write-ups of my current research here once they are cleared for publication.
         </p>
       </div>
 
@@ -882,7 +882,7 @@
           <text x="72" y="256" font-family="JetBrains Mono, monospace" font-size="10" fill="#1d5f99" letter-spacing="0.06em">A FINDING SOMEONE CAN ACT ON</text>
         </svg>
         <p class="fig-caption">
-          <span>Fig. 02 — How each project is approached</span>
+          <span>How each project is approached</span>
           <span>Illustrative</span>
         </p>
       </aside>
@@ -906,14 +906,14 @@
 
       <div class="about-copy reveal" data-delay="1">
         <p class="eyebrow">About</p>
-        <h2 id="about-heading">About Amiola</h2>
+        <h2 id="about-heading">About me</h2>
         <p>
-          Amiola Onabanjo holds an <strong>MSc in Data Science</strong> from Liverpool John Moores University
-          (2026) and a <strong>BSc in Computer Science</strong> from Olabisi Onabanjo University.
-          He is based in Liverpool, UK.
+          I'm Amiola Onabanjo. I hold an <strong>MSc in Data Science</strong> from Liverpool John Moores University
+          (2026) and a <strong>BSc in Computer Science</strong> from Olabisi Onabanjo University,
+          and I'm based in Liverpool, UK.
         </p>
         <p>
-          His work spans simulation modelling, machine learning, natural-language processing,
+          My work spans simulation modelling, machine learning, natural-language processing,
           exploratory data analysis, and evidence-based research. Across these projects runs a
           consistent interest: investigating complex questions carefully, being transparent about
           data limitations, and connecting technical methods to outcomes that matter — whether that
@@ -1115,7 +1115,7 @@
           Interested in data science, research, modelling, or analytical work? Let's talk.
         </p>
         <a class="btn btn--primary" href="mailto:onabanjoamiola@gmail.com">
-          Email Amiola
+          Email me
           <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M1.5 3l4.5 3.5L10.5 3M1.5 3v6h9V3"/></svg>
         </a>
       </div>
