@@ -251,42 +251,39 @@
 
       <!-- Project 02 -->
       <article class="project reveal" id="project-har" aria-labelledby="p2-title">
-        <div class="project-media" aria-hidden="true">
-          <svg viewBox="0 0 480 290" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <div class="project-media project-media--har" id="har-demo">
+          <svg viewBox="0 0 480 270" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="har-demo-title">
+            <title id="har-demo-title">Illustrative phone motion signal for walking</title>
             <g font-family="JetBrains Mono, monospace" font-size="10" fill="currentColor" fill-opacity="0.6" letter-spacing="0.1em">
-              <text x="30" y="36">20 HZ ACCELEROMETER · ILLUSTRATIVE</text>
+              <text x="30" y="30">PHONE MOTION · 10 SECONDS · ILLUSTRATIVE</text>
             </g>
-            <!-- lane frames -->
-            <g stroke="currentColor" stroke-opacity="0.25" stroke-width="1">
-              <path d="M64 70h386M64 140h386M64 210h386"/>
+            <g font-family="JetBrains Mono, monospace" font-size="9" letter-spacing="0.06em" text-anchor="end">
+              <text x="450" y="30" fill="currentColor" fill-opacity="0.55">MODEL GOT IT RIGHT</text>
+              <text x="450" y="46" fill="#1d5f99" font-size="12" font-weight="500" data-har-recall>97% OF THE TIME</text>
             </g>
-            <!-- lane labels -->
-            <g font-family="JetBrains Mono, monospace" font-size="10" fill="currentColor" fill-opacity="0.65">
-              <text x="34" y="74">X</text>
-              <text x="34" y="144">Y</text>
-              <text x="34" y="214">Z</text>
+            <g stroke="currentColor" stroke-opacity="0.22" stroke-width="1">
+              <path d="M64 92h386M64 160h386M64 228h386"/>
             </g>
-            <!-- signal traces -->
-            <path class="anim-draw" d="M64 70c10 0 12-16 22-16s12 22 22 22 12-24 22-24 12 18 22 18 12-14 22-14 12 20 22 20 12-22 22-22 12 16 22 16 12-18 22-18 12 14 22 14 12-12 22-12 12 16 22 16 12-14 22-14 12 10 22 10 12-8 22-8 12 6 22 6 12-4 22-4" stroke="#1d5f99" stroke-width="1.6" stroke-linecap="round"/>
-            <path class="anim-draw" d="M64 140c10 0 12 14 22 14s12-20 22-20 12 18 22 18 12-16 22-16 12 12 22 12 12-18 22-18 12 20 22 20 12-14 22-14 12 10 22 10 12-16 22-16 12 18 22 18 12-12 22-12 12 8 22 8 12-14 22-14 12 12 22 12 12-8 22-8" stroke="#1d5f99" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.85"/>
-            <path class="anim-draw" d="M64 210c10 0 12-8 22-8s12 12 22 12 12-10 22-10 12 14 22 14 12-12 22-12 12 8 22 8 12-14 22-14 12 16 22 16 12-10 22-10 12 6 22 6 12-12 22-12 12 14 22 14 12-8 22-8 12 4 22 4 12-6 22-6" stroke="#1d5f99" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.7"/>
-            <!-- marker -->
-            <path d="M232 52v176" stroke="currentColor" stroke-opacity="0.3" stroke-width="1" stroke-dasharray="3 3"/>
-            <g font-family="JetBrains Mono, monospace" font-size="9" fill="#1d5f99" letter-spacing="0.06em">
-              <text x="240" y="50">WINDOW</text>
+            <g font-family="JetBrains Mono, monospace" font-size="9" fill="currentColor" fill-opacity="0.6" letter-spacing="0.06em">
+              <text x="30" y="95">SIDE</text>
+              <text x="30" y="163">UP</text>
+              <text x="30" y="231">FWD</text>
             </g>
-            <!-- class chips -->
-            <g font-family="JetBrains Mono, monospace" font-size="9" letter-spacing="0.05em">
-              <rect x="30" y="242" width="64" height="20" rx="2" fill="#1d5f99" fill-opacity="0.12"/>
-              <text x="38" y="256" fill="#1d5f99">WALKING</text>
-              <rect x="102" y="242" width="72" height="20" rx="2" fill="currentColor" fill-opacity="0.08"/>
-              <text x="110" y="256" fill="currentColor" fill-opacity="0.6">STAIRS ↑</text>
-              <rect x="182" y="242" width="64" height="20" rx="2" fill="currentColor" fill-opacity="0.08"/>
-              <text x="190" y="256" fill="currentColor" fill-opacity="0.6">SITTING</text>
-              <rect x="254" y="242" width="56" height="20" rx="2" fill="currentColor" fill-opacity="0.08"/>
-              <text x="262" y="256" fill="currentColor" fill-opacity="0.6">…</text>
-            </g>
+            <path data-har-axis="0" stroke="#1d5f99" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path data-har-axis="1" stroke="#1d5f99" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.8"/>
+            <path data-har-axis="2" stroke="#1d5f99" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.6"/>
           </svg>
+          <div class="har-controls">
+            <div class="har-buttons" role="group" aria-label="Choose an activity">
+              <button type="button" data-har="walking" aria-pressed="true">Walking</button>
+              <button type="button" data-har="jogging" aria-pressed="false">Jogging</button>
+              <button type="button" data-har="upstairs" aria-pressed="false">Upstairs</button>
+              <button type="button" data-har="downstairs" aria-pressed="false">Downstairs</button>
+              <button type="button" data-har="sitting" aria-pressed="false">Sitting</button>
+              <button type="button" data-har="standing" aria-pressed="false">Standing</button>
+            </div>
+            <p class="har-caption" aria-live="polite" data-har-caption>A steady, repeating rhythm of about two steps a second.</p>
+          </div>
         </div>
 
         <div class="project-body">
@@ -507,9 +504,11 @@
           <p class="project-index"><span class="num">04</span> / Exploratory Analysis</p>
           <h3 id="p4-title">Four Datasets, Four Different Questions</h3>
           <p class="project-summary">
-            Four independent EDA projects spanning environmental science, clinical health,
-            materials science, and food science — 20 publication-quality visualisations
-            documented for both technical and general audiences.
+            Exploratory data analysis (EDA) is the first, careful look at a dataset: what is in it,
+            what patterns stand out, and what problems need fixing before anyone builds a model on it.
+            This project applied it to four public datasets from very different fields (ocean climate,
+            heart health, glass chemistry and wine quality), producing 20 charts written up for both
+            technical and general readers.
           </p>
           <ul class="tag-row" aria-label="Technologies">
             <li class="tag">R</li>
@@ -534,12 +533,32 @@
               <span class="disclosure-icon" aria-hidden="true"></span>
             </summary>
             <div class="details-panel">
+              <h4>El Niño: ocean temperatures across the Pacific</h4>
+              <p>El Niño is a periodic warming of the Pacific Ocean that shifts weather around the world. The data came from a network of moored ocean buoys across the tropical Pacific that record air and sea temperatures.</p>
               <ul>
-                <li><strong>El Niño:</strong> Ocean buoy temperature distributions; seasonal SST cycle peaking April–May in the equatorial Pacific.</li>
-                <li><strong>Heart Disease:</strong> ST depression and major vessel count as the strongest clinical predictors; correlation heatmap across all variables.</li>
-                <li><strong>Glass Identification:</strong> Calcium and silicon together provide the clearest separation between glass types by refractive index.</li>
-                <li><strong>Wine Quality:</strong> Alcohol content is the single strongest predictor; quality scores cluster at 5–6 with extreme ratings rare.</li>
+                <li><strong>What I looked at:</strong> where the buoys sit on a map, how temperature changes from west to east and across the year, and long-term sea temperature trends.</li>
+                <li><strong>What I found:</strong> temperatures are highest in the western Pacific and fall moving east. In the equator region both air and sea temperatures follow a clear yearly cycle, peaking around <strong>April–May</strong>.</li>
               </ul>
+              <h4>Heart disease: which clinical signs go with diagnosis</h4>
+              <p>A well-known set of patient records from Cleveland, used to study which test results are linked to heart disease.</p>
+              <ul>
+                <li><strong>What I looked at:</strong> how common the disease is in men and women, how clinical measurements relate to each other, and how they differ between patients with and without the disease.</li>
+                <li><strong>What I found:</strong> heart disease was more common in male patients. The two measurements most strongly linked to how severe it was were <strong>ST depression</strong> (a dip on the heart trace, the ECG, during exercise) and the <strong>number of major blood vessels</strong> showing on a scan. Patients with the disease also reached lower maximum heart rates during exercise.</li>
+              </ul>
+              <h4>Glass identification: telling glass types apart by chemistry</h4>
+              <p>A dataset originally collected for forensic work, where identifying a fragment of glass (from a window, a car or a container) can matter as evidence.</p>
+              <ul>
+                <li><strong>What I looked at:</strong> how many samples there are of each type, how each type's chemical make-up differs, and how chemistry relates to the <strong>refractive index</strong> (how much the glass bends light).</li>
+                <li><strong>What I found:</strong> calcium rises with refractive index while silicon falls. Together, those two elements separate the glass types more clearly than any others.</li>
+              </ul>
+              <h4>Wine quality: what chemistry goes with a better score</h4>
+              <p>Lab measurements for thousands of red and white wines, each given a quality score by human tasters.</p>
+              <ul>
+                <li><strong>What I looked at:</strong> how scores are spread, how each chemical property relates to quality, and how alcohol content changes across quality levels.</li>
+                <li><strong>What I found:</strong> alcohol content was the strongest single sign of a higher score. Better wines also tended to be less dense and to have less <strong>volatile acidity</strong> (the sharp, vinegar-like note). Most wines scored a middling 5 or 6, and very high or very low scores were rare.</li>
+              </ul>
+              <h4>A note on limits</h4>
+              <p>EDA shows patterns and associations, not causes. A next step would be formal statistical tests to confirm the patterns seen in the charts.</p>
             </div>
           </details>
         </div>
@@ -602,9 +621,11 @@
           <p class="project-index"><span class="num">05</span> / Stochastic Simulation</p>
           <h3 id="p5-title">Rise of the Superbugs</h3>
           <p class="project-summary">
-            A stochastic population dynamics study applying branching process theory to model
-            the survival and extinction of antibiotic-resistant bacterial populations across
-            five offspring distributions. Fully reproducible R Markdown report.
+            When an antibiotic kills most of an infection, do the few resistant bacteria that survive
+            die out or take over? This project used computer simulation to answer that, tracking
+            thousands of simulated bacterial populations generation by generation to see how often
+            resistance survives and what decides it. Co-authored with Imariabe Enobakhare as a fully
+            reproducible R Markdown report.
           </p>
           <ul class="tag-row" aria-label="Technologies">
             <li class="tag">R</li>
@@ -628,14 +649,30 @@
               <span class="disclosure-icon" aria-hidden="true"></span>
             </summary>
             <div class="details-panel">
+              <h4>The idea</h4>
+              <p>In each generation every bacterium has between 0 and 3 offspring, at random. What matters most is <strong>m</strong>, the average number of offspring per bacterium:</p>
+              <ul>
+                <li><strong>m above 1:</strong> the population can grow without limit, though it can still die out by bad luck early on.</li>
+                <li><strong>m exactly 1:</strong> it will die out eventually, but it may take many generations.</li>
+                <li><strong>m below 1:</strong> it is certain to die out.</li>
+              </ul>
+              <h4>What we did</h4>
+              <ul>
+                <li>Built a <strong>branching process</strong> simulation, a model in which each individual independently produces a random number of offspring, and ran it with <strong>Monte Carlo</strong> methods: repeating the experiment 1,000 times and counting the outcomes, with 95% confidence intervals around each estimate.</li>
+                <li>Compared <strong>five bacterial strains</strong> with different offspring patterns, from strains certain to die out to one with m&nbsp;=&nbsp;2.333.</li>
+                <li>Tested how the number of bacteria left after treatment (1, 5, 10, 20 or 50) changes the outcome.</li>
+                <li>Built a way to estimate m from observed population counts, and checked it on a case where the true answer (1.8) was known. It recovered the right value, and was reliable once at least 30 generations of data were available.</li>
+              </ul>
               <h4>Model-based findings</h4>
               <ul>
-                <li>1,000 independent trajectories per experiment; estimated extinction probability at <strong>0.329</strong> (95% CI [0.2999, 0.3581]).</li>
-                <li>The <strong>m&nbsp;=&nbsp;1</strong> threshold is a critical boundary — moving from m&nbsp;=&nbsp;1.0 to m&nbsp;=&nbsp;1.645 shifts extinction probability from <strong>98.9%</strong> to <strong>32.9%</strong>.</li>
-                <li>Initial population size matters independently of m — extinction probability drops from <strong>34.2%</strong> at Z₀&nbsp;=&nbsp;1 to effectively zero at Z₀&nbsp;=&nbsp;10.</li>
+                <li><strong>Extinction happens early or not at all.</strong> Populations that died out almost always did so within the first two generations. The ones that survived that window grew explosively.</li>
+                <li><strong>m&nbsp;=&nbsp;1 is a tipping point.</strong> Moving from m&nbsp;=&nbsp;1.0 to m&nbsp;=&nbsp;1.645 changes the chance of dying out from <strong>98.9%</strong> to <strong>32.9%</strong> (95% CI 30.0%–35.8%). Pushing a population below m&nbsp;=&nbsp;1 is not just a small improvement but a change in what happens to it.</li>
+                <li><strong>How many survive treatment matters as much as how fast they breed.</strong> Starting from a single bacterium, the population died out <strong>34.2%</strong> of the time. Starting from five, only <strong>0.4%</strong>. From ten or more, it never died out in the simulations.</li>
               </ul>
+              <h4>Why it matters</h4>
+              <p>In this model, leaving even a handful of resistant bacteria behind almost guarantees they persist, which points to why treatment that clears an infection completely matters.</p>
               <h4>Notes</h4>
-              <p>These are model-based findings from simulated branching processes, not direct clinical predictions. Co-authored with Imariabe Enobakhare.</p>
+              <p>These are model-based findings from simulated populations, not clinical predictions.</p>
             </div>
           </details>
         </div>
@@ -715,10 +752,11 @@
           <h3 id="p6-title">Unsafe Products and Public Health in Nigeria</h3>
           <p class="project-sub">What can the public verify about NAFDAC's regulatory results, 2020–2026?</p>
           <p class="project-summary">
-            A self-initiated, multi-phase evidence audit of NAFDAC — Nigeria's primary regulatory authority —
-            asking what the public record can actually confirm about enforcement activity, product quality,
-            and health outcomes from January 2020 to September 2026. Conducted under a personal Independent
-            Research Framework enforcing strict separation of evidence collection from interpretation.
+            Fake, substandard and contaminated medicines, food and cosmetics are killing people in Nigeria,
+            and NAFDAC is the agency meant to stop them. It reports a great deal of activity every year:
+            raids, recalls, inspections and prosecutions. This self-initiated review asked a simple question:
+            when NAFDAC says it acted, can the public find out whether anything got safer? Drawing on 96
+            sources, 60 of them independent of NAFDAC, it covers January 2020 to September 2026.
           </p>
           <ul class="tag-row" aria-label="Research areas">
             <li class="tag">Independent Research</li>
@@ -743,14 +781,30 @@
               <span class="disclosure-icon" aria-hidden="true"></span>
             </summary>
             <div class="details-panel">
-              <h4>Key findings as reported</h4>
+              <h4>The harm is real</h4>
               <ul>
-                <li>Of <strong>23 interventions</strong> reviewed, only <strong>1</strong> has an independently verifiable outcome — <strong>0</strong> show a measured improvement in product quality or health.</li>
-                <li>~<strong>25% medicine failure rate</strong> in the two strongest independent studies; specific deaths from unsafe products documented; national prevalence stated as unknown.</li>
-                <li>Central finding: the public evidence is not strong enough to show how much of NAFDAC's work is succeeding, where, and why — <strong>an accountability gap, not a verdict on effectiveness</strong>.</li>
+                <li>About <strong>one in four</strong> medicine samples failed quality tests in the two strongest independent studies: 66 of 260 in Anambra and Enugu, and 62 of 246 across six cities.</li>
+                <li>Independent studies also found <strong>bromate</strong> (a banned additive) in bread, <strong>bacteria</strong> in registered sachet water, <strong>mercury</strong> in skin creams, and the childbirth drug <strong>oxytocin</strong> failing quality tests.</li>
+                <li>Poisoned products kill. In 2008–09, before the review period, a teething syrup for babies contaminated with an industrial solvent killed <strong>54 of 57</strong> children affected. In September 2026 a methanol-laced local drink in Ondo State was linked to <strong>48 or 49 deaths</strong> (press reports, preliminary figures).</li>
               </ul>
+              <h4>What NAFDAC reports and what anyone can check</h4>
+              <p>Twenty-three NAFDAC interventions were followed step by step, from the problem to the action, the result, any follow-up and any measured change:</p>
+              <ul>
+                <li><strong>22</strong> had documented activity and <strong>17</strong> a documented immediate result.</li>
+                <li>Only <strong>3</strong> had any documented follow-up, <strong>2</strong> a measured outcome, and <strong>1</strong> an outcome the public can verify independently. That one is a WHO rating of the agency's capacity, not evidence of safer products.</li>
+                <li><strong>None</strong> showed a measured improvement in product quality or in health.</li>
+                <li>Of 21 targets checked from NAFDAC's 2024–2027 Strategic Plan, <strong>none</strong> could be shown fully achieved, <strong>17</strong> could not be verified at all, and <strong>2</strong> appear not achieved on NAFDAC's own figures.</li>
+              </ul>
+              <h4>Claims that do not stand up to checking</h4>
+              <ul>
+                <li>A February 2024 newspaper report quoted the Director-General as putting the average rate of substandard and falsified medicines at <strong>about 10%</strong>. The two strongest independent studies found about <strong>25%</strong>, though they tested different products in different places.</li>
+                <li>NAFDAC's own testing report prints its 2023 failure rate <strong>three different ways</strong>: 5.8%, 1.9% and 19%. Of 52 percentages rechecked against the report's own numbers, <strong>9</strong> did not match.</li>
+                <li>The same report says medicine quality "seems to have improved over the years", but each year's survey tested different products in different states with different methods, so no trend can be shown.</li>
+              </ul>
+              <h4>What it means</h4>
+              <p>For most of what NAFDAC reports, the public record stops at the action. A recall announced is not a recall completed, and a raid on a market does not show fewer fake medicines are sold there afterwards. When a public regulator cannot show the results of its work, that is itself a problem. It is <strong>an accountability gap, not proof of failure</strong>.</p>
               <h4>Scope note</h4>
-              <p>This audit examines the quality and limits of publicly available evidence. It does not conclude that the regulator is ineffective, and it does not claim national prevalence figures beyond what the cited independent studies report.</p>
+              <p>The review uses only publicly available sources, and every figure is traced to a listed reference. It does not conclude that NAFDAC is ineffective. No independent study is nationally representative, so no national rate of unsafe products, and no share of illness caused by them, can yet be calculated.</p>
             </div>
           </details>
         </div>
