@@ -251,39 +251,58 @@
 
       <!-- Project 02 -->
       <article class="project reveal" id="project-har" aria-labelledby="p2-title">
-        <div class="project-media project-media--har" id="har-demo">
-          <svg viewBox="0 0 480 270" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="har-demo-title">
-            <title id="har-demo-title">Illustrative phone motion signal for walking</title>
+        <div class="project-media" id="har-demo">
+          <svg viewBox="0 0 480 290" fill="none" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="Illustrative accelerometer signal. Choose an activity to see its pattern.">
             <g font-family="JetBrains Mono, monospace" font-size="10" fill="currentColor" fill-opacity="0.6" letter-spacing="0.1em">
-              <text x="30" y="30">PHONE MOTION · 10 SECONDS · ILLUSTRATIVE</text>
+              <text x="30" y="36">20 HZ ACCELEROMETER · ILLUSTRATIVE</text>
             </g>
-            <g font-family="JetBrains Mono, monospace" font-size="9" letter-spacing="0.06em" text-anchor="end">
-              <text x="450" y="30" fill="currentColor" fill-opacity="0.55">MODEL GOT IT RIGHT</text>
-              <text x="450" y="46" fill="#1d5f99" font-size="12" font-weight="500" data-har-recall>97% OF THE TIME</text>
+            <!-- lane frames -->
+            <g stroke="currentColor" stroke-opacity="0.25" stroke-width="1">
+              <path d="M64 70h386M64 140h386M64 210h386"/>
             </g>
-            <g stroke="currentColor" stroke-opacity="0.22" stroke-width="1">
-              <path d="M64 92h386M64 160h386M64 228h386"/>
+            <!-- lane labels -->
+            <g font-family="JetBrains Mono, monospace" font-size="10" fill="currentColor" fill-opacity="0.65">
+              <text x="34" y="74">X</text>
+              <text x="34" y="144">Y</text>
+              <text x="34" y="214">Z</text>
             </g>
-            <g font-family="JetBrains Mono, monospace" font-size="9" fill="currentColor" fill-opacity="0.6" letter-spacing="0.06em">
-              <text x="30" y="95">SIDE</text>
-              <text x="30" y="163">UP</text>
-              <text x="30" y="231">FWD</text>
+            <!-- signal traces (drawn by script) -->
+            <path class="anim-draw" data-har-axis="0" stroke="#1d5f99" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path class="anim-draw" data-har-axis="1" stroke="#1d5f99" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.85"/>
+            <path class="anim-draw" data-har-axis="2" stroke="#1d5f99" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.7"/>
+            <!-- marker -->
+            <path d="M232 52v176" stroke="currentColor" stroke-opacity="0.3" stroke-width="1" stroke-dasharray="3 3"/>
+            <g font-family="JetBrains Mono, monospace" font-size="9" fill="#1d5f99" letter-spacing="0.06em">
+              <text x="240" y="50">WINDOW</text>
             </g>
-            <path data-har-axis="0" stroke="#1d5f99" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-            <path data-har-axis="1" stroke="#1d5f99" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.8"/>
-            <path data-har-axis="2" stroke="#1d5f99" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.6"/>
+            <!-- class chips (clickable) -->
+            <g font-family="JetBrains Mono, monospace" font-size="9" letter-spacing="0.05em">
+              <g class="har-chip" data-har="walking" role="button" tabindex="0" aria-pressed="true" aria-label="Show walking">
+                <rect x="30" y="242" width="64" height="20" rx="2"/>
+                <text x="38" y="256">WALKING</text>
+              </g>
+              <g class="har-chip" data-har="jogging" role="button" tabindex="0" aria-pressed="false" aria-label="Show jogging">
+                <rect x="100" y="242" width="64" height="20" rx="2"/>
+                <text x="108" y="256">JOGGING</text>
+              </g>
+              <g class="har-chip" data-har="upstairs" role="button" tabindex="0" aria-pressed="false" aria-label="Show stairs up">
+                <rect x="166" y="242" width="72" height="20" rx="2"/>
+                <text x="174" y="256">STAIRS ↑</text>
+              </g>
+              <g class="har-chip" data-har="downstairs" role="button" tabindex="0" aria-pressed="false" aria-label="Show stairs down">
+                <rect x="240" y="242" width="72" height="20" rx="2"/>
+                <text x="248" y="256">STAIRS ↓</text>
+              </g>
+              <g class="har-chip" data-har="sitting" role="button" tabindex="0" aria-pressed="false" aria-label="Show sitting">
+                <rect x="314" y="242" width="60" height="20" rx="2"/>
+                <text x="322" y="256">SITTING</text>
+              </g>
+              <g class="har-chip" data-har="standing" role="button" tabindex="0" aria-pressed="false" aria-label="Show standing">
+                <rect x="376" y="242" width="70" height="20" rx="2"/>
+                <text x="384" y="256">STANDING</text>
+              </g>
+            </g>
           </svg>
-          <div class="har-controls">
-            <div class="har-buttons" role="group" aria-label="Choose an activity">
-              <button type="button" data-har="walking" aria-pressed="true">Walking</button>
-              <button type="button" data-har="jogging" aria-pressed="false">Jogging</button>
-              <button type="button" data-har="upstairs" aria-pressed="false">Upstairs</button>
-              <button type="button" data-har="downstairs" aria-pressed="false">Downstairs</button>
-              <button type="button" data-har="sitting" aria-pressed="false">Sitting</button>
-              <button type="button" data-har="standing" aria-pressed="false">Standing</button>
-            </div>
-            <p class="har-caption" aria-live="polite" data-har-caption>A steady, repeating rhythm of about two steps a second.</p>
-          </div>
         </div>
 
         <div class="project-body">
