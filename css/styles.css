@@ -1718,77 +1718,11 @@ a.status-note:hover {
   .project-details[open] .details-panel { display: block; }
 }
 
-/* ── HAR: interactive activity explorer ── */
-.project-media--har {
-  aspect-ratio: auto;
-  display: flex;
-  flex-direction: column;
-  align-items: stretch;
-  padding-block: 0.75rem 1rem;
-}
-
-.project-media--har svg {
-  width: 100%;
-  display: block;
-}
-
-.project:hover .project-media--har svg { transform: none; }
-
-.har-controls {
-  display: flex;
-  flex-direction: column;
-  gap: 0.6rem;
-  padding-inline: 4%;
-}
-
-.har-buttons {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.35rem;
-}
-
-.har-buttons button {
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
-  font-weight: 500;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  padding: 0.45em 0.7em;
-  border-radius: 3px;
-  border: 1px solid var(--line-2);
-  background: var(--surface);
-  color: var(--ink-2);
-  cursor: pointer;
-  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
-}
-
-.har-buttons button:hover { border-color: var(--blue); color: var(--blue); }
-
-.har-buttons button[aria-pressed="true"] {
-  background: var(--blue);
-  border-color: var(--blue);
-  color: var(--surface);
-}
-
-.har-buttons button:focus-visible {
-  outline: 2px solid var(--blue);
-  outline-offset: 2px;
-}
-
-.har-caption {
-  font-size: var(--text-sm);
-  color: var(--ink-2);
-  line-height: 1.5;
-  min-height: 3em;
-}
-
-.project-media--har [data-har-axis] {
-  transition: stroke-dashoffset 0.7s var(--ease);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .project-media--har [data-har-axis] { transition: none; }
-}
-
-.project-media--har [data-har-axis] { stroke: var(--blue); }
-.project-media--har [data-har-recall] { fill: var(--blue); }
+/* ── HAR: clickable activity chips ── */
+.har-chip { cursor: pointer; outline: none; }
+.har-chip rect { fill: currentColor; fill-opacity: 0.08; transition: fill-opacity 0.2s ease; }
+.har-chip text { fill: currentColor; fill-opacity: 0.6; }
+.har-chip:hover rect { fill-opacity: 0.16; }
+.har-chip[aria-pressed="true"] rect { fill: #1d5f99; fill-opacity: 0.12; }
+.har-chip[aria-pressed="true"] text { fill: #1d5f99; fill-opacity: 1; }
+.har-chip:focus-visible rect { stroke: #1d5f99; stroke-width: 1.5; }
